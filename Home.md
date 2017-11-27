@@ -105,40 +105,65 @@ This will be a review of missing chemical concepts relative to needs for metadat
 
 ## 4 Working Schedule
 
-4.1 Day 1 Tuesday Nov. 28th[edit]
+### 4.1 Day 1 Tuesday Nov. 28th[
 9:00 - 9:30 Introductions, Welcome, Logistics & Schedule Overview –DOI
+
 Main room OS-OCIO Magnolia Conference Room 7013 MIB Note - Morning session includes an adobe connect virtual meeting
+
 9:30 - 9:40 Pascal Hitzler will brief the group on 1st U.S. Semantic Technologies Symposium planned for March 1-2
+
 9:40 – 10:00 Workshop Vision, Strategy & methods, tools... - Gary Berg-Cross and others
+
 10:00 -11:00 Working Topics (Presented by Topic Leaders)
+
 11:00- 11:15  Break
-11:15 – 12:15 Group organization and introductions - setting goals and process
-                     Breakout Rooms 
+11:15 – 12:15 Group organization and introductions - setting goals and process Breakout Rooms 
+
  12:15 – 1:30  Lunch
+
 1:30 – 4:00 Resume topic breakout meetings
+
 4:00-5:30 Group Reports to the Whole – Magnolia Conference Room as a virtual meeting
+
 Post 5:30 PM – Groups may make arrangements for dinner on their own
 
-Day 2: Wednesday Nov. 29th[edit]
+
+### Day 2: Wednesday Nov. 29th
+
 9:00~9:15 Updates, Q & A etc. (schedule etc.) Main room
+
 9:15- 9:45 Presentation on Formalizing things Torsten Hahmann
+
 9:45-10:45 Group Work on Concepts, Vocabulary and Model (Breakout Rooms)
 ~ 10:45 -11 Break
+
 11:00-12:15 Group Work on Draft Models (Breakout Rooms)
+
 12:15 -1:15 Lunch and Networking – on your own
 1:15- 2:45 Work Groups – draft final conceptual model (Breakout Rooms)
+
 2:45- 3:15 Work Groups identify data to test model & Prepare initial formalizations
+
 3:15-3:30 Break    3:30-4:30 Prepare Brief Back Report (Breakout Rooms)
+
 4:30-5:30 Interim Group reports and discussion Main Room (Broadcast as Virtual Meeting)
+
 Dinner as organized by group interest
 
-Day 3 Thursday Nov. 30[edit]
+### Day 3 Thursday Nov. 30
+
 9:00-9:15 Updates, Q & A etc. (schedule, GiTHub effort etc.) Main Meeting Room
+
 9:15-10:45 Work Groups Firming up products and alignments (Breakout Rooms)
+
                     10:45-11:00 Break 
+
 11:00-12:00 Prepare group reports and plans for follow up (Breakout Rooms)
+
              12:00 -1:00 Lunch and Networking - On your Own
+
 1:00 ~ 2:30 Group reports & Wrap up (Main Room) We expect to end around 2:30 pm to allow people to travel as needed.
+
 
 ## 5 Organizers
 
